@@ -36,8 +36,6 @@ python -m streamlit run app.py
 
 ## Business recommendations
 
-## Business recommendations
-
 1. **Learn from Branch B in Health and beauty.** This is the weakest product line overall (49,193.74), and Branch A earns only 12,597.75 from it versus 19,980.66 at Branch B. Compare shelf placement, promotions, and stock between the two branches and copy what works at B.
 2. **Match stock and promotions to each branch's strengths.** Branch C leads in Food and beverages (23,766.86) and Fashion accessories (21,560.07) but is weakest in Home and lifestyle (13,895.55), where Branch A leads with 22,417.20. Branches can share practices, and each should stock more of what already sells there.
 3. **Plan around revenue swings instead of discounting for ratings.** Daily revenue ranges from 934.24 (2019-02-13) to 7,474.05 (2019-03-09) with no steady trend, so staffing and stock should be planned around peak days. Price has almost no relationship with rating (correlation -0.009), so lowering prices will not raise satisfaction.
