@@ -28,7 +28,11 @@ python -m streamlit run app.py
 
 ## Screenshots
 
-(add screenshots here)
+![Dashboard overview](screenshots/dashboard.png)
+![Dashboard 2](screenshots/dashboard2.png)
+![Dashboard 3](screenshots/dashboard3.png)
+![Dashboard 4](screenshots/dashboard4.png)
+![Dashboard 5](screenshots/dashboard5.png)
 
 ## Business recommendations
 
