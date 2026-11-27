@@ -2,7 +2,7 @@
 
 An interactive business intelligence dashboard built with Streamlit and Plotly.
 
-**Live app:** (this link will be added after deployment)
+**Live app:** https://bidm-bi-app-supermarket-dashboard.streamlit.app
 
 ## Dataset
 
